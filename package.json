@@ -19,9 +19,9 @@
   "author": "MSW CVI IT Team",
   "license": "MIT",
   "devDependencies": {
-    "@playwright/test": "^1.40.0"
+    "@playwright/test": "^1.65.1"
   },
   "dependencies": {
-    "playwright": "^1.55.0"
+    "playwright": "^1.65.1"
   }
 }
